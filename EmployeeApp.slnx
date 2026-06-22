@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EmployeeApp.Api/EmployeeApp.Api.csproj" />
+  <Project Path="EmployeeApp.Shared/EmployeeApp.Shared.csproj" Id="8c6d6a0e-eefa-4409-a02c-50fc56707028" />
+  <Project Path="EmployeeApp.UI/EmployeeApp.UI.csproj" Id="36eb2192-72fa-4b48-9b32-89b190e0d232" />
+</Solution>

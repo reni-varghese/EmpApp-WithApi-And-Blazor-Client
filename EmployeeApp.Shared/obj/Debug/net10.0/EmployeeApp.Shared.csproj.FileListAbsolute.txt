@@ -1,0 +1,12 @@
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\EmployeeApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\EmployeeApp.Shared.AssemblyInfoInputs.cache
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\EmployeeApp.Shared.AssemblyInfo.cs
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\EmployeeApp.Shared.csproj.CoreCompileInputs.cache
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\EmployeeApp.Shared.sourcelink.json
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\bin\Debug\net10.0\EmployeeApp.Shared.deps.json
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\bin\Debug\net10.0\EmployeeApp.Shared.dll
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\bin\Debug\net10.0\EmployeeApp.Shared.pdb
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\EmployeeApp.Shared.dll
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\refint\EmployeeApp.Shared.dll
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\EmployeeApp.Shared.pdb
+C:\Blazor-Demo\EmployeeApp\EmployeeApp.Shared\obj\Debug\net10.0\ref\EmployeeApp.Shared.dll
