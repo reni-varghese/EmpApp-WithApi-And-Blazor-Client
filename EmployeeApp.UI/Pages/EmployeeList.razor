@@ -1,0 +1,101 @@
+﻿@page "/employees"
+@using System.Net.Http.Headers
+
+@inject HttpClient Http
+
+@inject IJSRuntime Js
+
+<h3 class="text-primary">EmployeeList</h3>
+@if (Employees == null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <div>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Employee Id</th>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Age</th>
+                    <th>Salary</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var emp in Employees)
+                {
+                    <tr>
+                        <td>@emp.Id</td>
+                        <td>@emp.Name</td>
+                        <td>@emp.Gender</td>
+                        <td>@emp.Age</td>
+                        <td>@emp.Salary</td>
+                        <td>
+                            <AuthorizeView Roles="User,Admin">
+                                <Authorized Context="editCtx">
+
+                                    <NavLink class="btn btn-outline-primary" href="@($"edit/{emp.Id}")">
+                                        Edit
+                                    </NavLink>
+                                </Authorized>
+                            </AuthorizeView>
+                            <AuthorizeView Roles="Admin">
+
+                                <Authorized Context="deleteCtx">
+
+                           
+                                    <button @onclick="() => HandleDelete(emp.Id)"
+                                            class="btn btn-outline-danger">
+                                        Delete
+                                    </button>
+                                </Authorized>
+                            </AuthorizeView>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+
+
+
+@code {
+
+    private List<EmployeeDto> Employees;
+
+    protected async override Task OnInitializedAsync()
+    {
+
+        var token = await Js.InvokeAsync<string>("localStorage.getItem", "token");
+
+        Http.DefaultRequestHeaders.Authorization =
+            new AuthenticationHeaderValue("Bearer", token);
+
+        Employees = await Http.GetFromJsonAsync<List<EmployeeDto>>("api/employees");
+
+
+
+    }
+
+    private async Task HandleDelete(int id)
+    {
+        var token = await Js.InvokeAsync<string>("localStorage.getItem", "token");
+
+        Http.DefaultRequestHeaders.Authorization =
+            new AuthenticationHeaderValue("Bearer", token);
+
+        await Http.DeleteAsync($"api/employees/{id}");
+
+        
+
+        Employees.RemoveAll(x => x.Id == id);
+
+
+    }
+
+}

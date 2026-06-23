@@ -2,6 +2,8 @@
 
 @inject HttpClient Http
 
+@inject NavigationManager Nav
+
 <h3 class="text-primary">Register</h3>
 <div class="col-4">
     <EditForm Model="RegisterRequest" OnValidSubmit="HandleRegister">
@@ -48,6 +50,7 @@
         if (response.IsSuccessStatusCode)
         {
             Console.WriteLine("User Registered successfully");
+            Nav.NavigateTo("login");
         }
         else
         {

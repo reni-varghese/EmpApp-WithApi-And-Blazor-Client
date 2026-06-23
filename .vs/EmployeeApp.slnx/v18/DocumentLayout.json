@@ -3,124 +3,16 @@
   "WorkspaceRootPath": "C:\\Blazor-Demo\\EmployeeApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\auth\\customauthenticationstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\auth\\customauthenticationstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\employeeapp.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\employeeapp.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C6D6A0E-EEFA-4409-A02C-50FC56707028}|EmployeeApp.Shared\\EmployeeApp.Shared.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.shared\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C6D6A0E-EEFA-4409-A02C-50FC56707028}|EmployeeApp.Shared\\EmployeeApp.Shared.csproj|solutionrelative:employeeapp.shared\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C6D6A0E-EEFA-4409-A02C-50FC56707028}|EmployeeApp.Shared\\EmployeeApp.Shared.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.shared\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C6D6A0E-EEFA-4409-A02C-50FC56707028}|EmployeeApp.Shared\\EmployeeApp.Shared.csproj|solutionrelative:employeeapp.shared\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.ui\\pages\\employeelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36EB2192-72FA-4B48-9B32-89B190E0D232}|EmployeeApp.UI\\EmployeeApp.UI.csproj|solutionrelative:employeeapp.ui\\pages\\employeelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\exceptions\\invalidageexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\exceptions\\invalidageexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\exceptions\\employeenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\exceptions\\employeenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -130,47 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "App.razor",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\App.razor",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\App.razor",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\App.razor",
-              "RelativeToolTip": "EmployeeApp.UI\\App.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-22T07:02:51.896Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CustomAuthenticationStateProvider.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Auth\\CustomAuthenticationStateProvider.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\Auth\\CustomAuthenticationStateProvider.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Auth\\CustomAuthenticationStateProvider.cs",
-              "RelativeToolTip": "EmployeeApp.UI\\Auth\\CustomAuthenticationStateProvider.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAowA0AAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-22T06:23:10.804Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "EmployeeApp.UI",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\EmployeeApp.UI.csproj",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\EmployeeApp.UI.csproj",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\EmployeeApp.UI.csproj",
-              "RelativeToolTip": "EmployeeApp.UI\\EmployeeApp.UI.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-22T06:22:37.255Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
@@ -178,338 +31,41 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Layout\\MainLayout.razor",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\Layout\\MainLayout.razor",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Layout\\MainLayout.razor",
-              "RelativeToolTip": "EmployeeApp.UI\\Layout\\MainLayout.razor",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-22T06:06:23.116Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "_Imports.razor",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\_Imports.razor",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\_Imports.razor",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\_Imports.razor",
-              "RelativeToolTip": "EmployeeApp.UI\\_Imports.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-22T05:50:12.872Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Program.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\Program.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Program.cs",
-              "RelativeToolTip": "EmployeeApp.UI\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-22T05:43:43.728Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Program.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Program.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Program.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Program.cs",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAAAF8AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T06:07:30.095Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Login.razor",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Pages\\Login.razor",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\Pages\\Login.razor",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Pages\\Login.razor",
-              "RelativeToolTip": "EmployeeApp.UI\\Pages\\Login.razor",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-22T05:45:43.698Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AuthResponse.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Shared\\Dtos\\AuthResponse.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Shared\\Dtos\\AuthResponse.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Shared\\Dtos\\AuthResponse.cs",
-              "RelativeToolTip": "EmployeeApp.Shared\\Dtos\\AuthResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-22T06:16:30.837Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainLayout.razor.css",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Layout\\MainLayout.razor.css",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\Layout\\MainLayout.razor.css",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Layout\\MainLayout.razor.css",
-              "RelativeToolTip": "EmployeeApp.UI\\Layout\\MainLayout.razor.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-06-22T06:06:21.568Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "NavMenu.razor",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Layout\\NavMenu.razor",
-              "RelativeDocumentMoniker": "EmployeeApp.UI\\Layout\\NavMenu.razor",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Layout\\NavMenu.razor",
-              "RelativeToolTip": "EmployeeApp.UI\\Layout\\NavMenu.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-22T06:06:15.093Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
               "Title": "Register.razor",
               "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Pages\\Register.razor",
               "RelativeDocumentMoniker": "EmployeeApp.UI\\Pages\\Register.razor",
               "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Pages\\Register.razor",
               "RelativeToolTip": "EmployeeApp.UI\\Pages\\Register.razor",
-              "ViewState": "AgIAACUAAAAAAAAAAAAmwDUAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADQAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-22T05:56:37.588Z",
+              "WhenOpened": "2026-06-23T06:30:09.556Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Properties\\launchSettings.json",
-              "RelativeToolTip": "EmployeeApp.Api\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-22T05:44:27.49Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "EmployeeDto.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Shared\\Dtos\\EmployeeDto.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Shared\\Dtos\\EmployeeDto.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Shared\\Dtos\\EmployeeDto.cs",
-              "RelativeToolTip": "EmployeeApp.Shared\\Dtos\\EmployeeDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-22T05:43:14.841Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "InvalidAgeException.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Exceptions\\InvalidAgeException.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Exceptions\\InvalidAgeException.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Exceptions\\InvalidAgeException.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Exceptions\\InvalidAgeException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T06:10:14.682Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "EmployeeNotFoundException.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Exceptions\\EmployeeNotFoundException.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Exceptions\\EmployeeNotFoundException.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Exceptions\\EmployeeNotFoundException.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Exceptions\\EmployeeNotFoundException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T06:09:31.971Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "GlobalExceptionHandler.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Middlewares\\GlobalExceptionHandler.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Middlewares\\GlobalExceptionHandler.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Middlewares\\GlobalExceptionHandler.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Middlewares\\GlobalExceptionHandler.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T06:01:34.11Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 2,
               "Title": "EmployeeController.cs",
               "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Controllers\\EmployeeController.cs",
               "RelativeDocumentMoniker": "EmployeeApp.Api\\Controllers\\EmployeeController.cs",
               "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Controllers\\EmployeeController.cs",
               "RelativeToolTip": "EmployeeApp.Api\\Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBQAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T06:25:00.643Z",
+              "WhenOpened": "2026-06-23T05:47:46.787Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\AuthService.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Services\\AuthService.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAADwv0gAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T10:00:53.7Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "IAuthService.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\IAuthService.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Services\\IAuthService.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\IAuthService.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Services\\IAuthService.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAEBUwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T10:00:53.581Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAlwDUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T08:40:51.298Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T05:57:26.213Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "MappingProfile.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Mappings\\MappingProfile.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Mappings\\MappingProfile.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Mappings\\MappingProfile.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Mappings\\MappingProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T06:15:25.643Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "EmployeeService.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\EmployeeService.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Services\\EmployeeService.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\EmployeeService.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Services\\EmployeeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwDAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T06:07:10.27Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "IEmployeeService.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\IEmployeeService.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Services\\IEmployeeService.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\IEmployeeService.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Services\\IEmployeeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T06:04:04.419Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Repository.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Repositories\\Repository.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Repositories\\Repository.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Repositories\\Repository.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Repositories\\Repository.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAcwDYAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T05:43:27.537Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "EmployeeRepository.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Repositories\\EmployeeRepository.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Repositories\\EmployeeRepository.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Repositories\\EmployeeRepository.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Repositories\\EmployeeRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T05:57:33.141Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Models\\Employee.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Models\\Employee.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Models\\Employee.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Models\\Employee.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAABkAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T05:32:27.224Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "IEmployeeRepository.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Repositories\\IEmployeeRepository.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Repositories\\IEmployeeRepository.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Repositories\\IEmployeeRepository.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Repositories\\IEmployeeRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T05:54:42.65Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Repositories\\IRepository.cs",
-              "RelativeDocumentMoniker": "EmployeeApp.Api\\Repositories\\IRepository.cs",
-              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Repositories\\IRepository.cs",
-              "RelativeToolTip": "EmployeeApp.Api\\Repositories\\IRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T05:35:37.797Z"
+              "DocumentIndex": 1,
+              "Title": "EmployeeList.razor",
+              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Pages\\EmployeeList.razor",
+              "RelativeDocumentMoniker": "EmployeeApp.UI\\Pages\\EmployeeList.razor",
+              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.UI\\Pages\\EmployeeList.razor",
+              "RelativeToolTip": "EmployeeApp.UI\\Pages\\EmployeeList.razor",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T05:39:34.301Z",
+              "EditorCaption": ""
             }
           ]
         }

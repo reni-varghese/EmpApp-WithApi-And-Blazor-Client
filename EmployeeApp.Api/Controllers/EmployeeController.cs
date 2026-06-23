@@ -13,15 +13,15 @@ namespace EmployeeApp.Api.Controllers
     public class EmployeeController(IEmployeeService service) : ControllerBase
     {
         [HttpGet]
-        [AllowAnonymous]
+        [Authorize(AuthenticationSchemes = JwtBearerDefaults.AuthenticationScheme, Roles = "User,Admin")]
         public async Task<IActionResult> GetAll()
         {
             var result = await service.GetAllAsync();
-            throw new ArgumentNullException("Something went wrong. Please try after sometime");
-            //return Ok(result);
+            //throw new ArgumentNullException("Something went wrong. Please try after sometime");
+            return Ok(result);
         }
         [HttpGet("{id}")]
-        [AllowAnonymous]
+        [Authorize(AuthenticationSchemes =JwtBearerDefaults.AuthenticationScheme,Roles ="User,Admin")]
         public async Task<IActionResult> GetById([FromRoute] int id)
         {
             var result = await service.GetByIdAsync(id);

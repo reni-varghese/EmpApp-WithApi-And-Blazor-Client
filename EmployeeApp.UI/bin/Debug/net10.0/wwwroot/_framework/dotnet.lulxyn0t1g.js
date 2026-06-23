@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "EmployeeApp.UI",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-Hd4vguAELfkrxjJ+KZf4RSWGDvp613CEWqHBi00g70E=",
+    "hash": "sha256-i3Xm2/4K75zEvb9/7l72sEHJj9wef24SIRJpFxQsQ9w=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.ikrs475e5v.js"
@@ -1254,8 +1254,8 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "EmployeeApp.UI.wasm",
-        "name": "EmployeeApp.UI.2xtkn8pw9q.wasm",
-        "hash": "sha256-dvsywHswmDc2BGZNfYTiwyeqNzyUrYBUyFDniGG2MhA=",
+        "name": "EmployeeApp.UI.g53wzeazjv.wasm",
+        "hash": "sha256-9DJ1gr2t4YNZoFT3FjIx3GthzKP6jzwsfm3lif7C/tA=",
         "cache": "force-cache"
       }
     ],
@@ -1268,8 +1268,8 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "EmployeeApp.UI.pdb",
-        "name": "EmployeeApp.UI.rkf7pkcdj1.pdb",
-        "hash": "sha256-ZSywjuarN2OT8uWABt2ReLcyYue2a6I3ZgBi0SeeMuE=",
+        "name": "EmployeeApp.UI.nr1v6mwrw3.pdb",
+        "hash": "sha256-s7h4aCuenhkVOoo9THMsVxoaN3CuXsPy3p6aw8KPOQs=",
         "cache": "force-cache"
       }
     ],
