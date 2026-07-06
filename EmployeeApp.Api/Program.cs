@@ -1,5 +1,6 @@
 using EmployeeApp.Api.Data;
 using EmployeeApp.Api.Mappings;
+using EmployeeApp.Api.Messaging;
 using EmployeeApp.Api.Middlewares;
 using EmployeeApp.Api.Repositories;
 using EmployeeApp.Api.Services;
@@ -61,11 +62,13 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
 builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
 builder.Services.AddScoped<IEmployeeService, EmployeeService>();
 builder.Services.AddScoped<IAuthService,AuthService>();
+builder.Services.AddSingleton<RabbitMqPublisher>();
+builder.Services.AddHostedService<EmployeeEventConsumer>();
 builder.Services.AddCors(p =>
 {
     p.AddPolicy("CorsPolicy", cfg =>
     {
-        cfg.WithOrigins("https://localhost:7008")
+        cfg.WithOrigins("https://localhost:7008","http://localhost:4200")
         
         .AllowAnyHeader().AllowAnyMethod();
     });

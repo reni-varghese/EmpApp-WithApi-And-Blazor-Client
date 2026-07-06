@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blazor WASM – AuthTokenHandler Training Guide</title>
+  <style>
+    /* ── Page & Print ───────────────────────────── */
+    @page { size: A4; margin: 20mm 18mm; }
+    @media print {
+      .no-print { display: none; }
+      pre        { white-space: pre-wrap; }
+      h2         { page-break-before: always; }
+      h2.no-break{ page-break-before: avoid;  }
+    }
+
+    /* ── Base ───────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 13.5px;
+      color: #1e1e2e;
+      background: #f5f5f7;
+      line-height: 1.7;
+    }
+    a { color: #512bd4; }
+
+    /* ── Wrapper ─────────────────────────────────── */
+    .page {
+      max-width: 860px;
+      margin: 30px auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 24px rgba(0,0,0,.10);
+      padding: 48px 56px 60px;
+    }
+
+    /* ── Cover ───────────────────────────────────── */
+    .cover {
+      text-align: center;
+      padding: 40px 0 32px;
+      border-bottom: 3px solid #512bd4;
+      margin-bottom: 36px;
+    }
+    .cover .badge {
+      display: inline-block;
+      background: #512bd4;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+    .cover h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #1e1e2e;
+      line-height: 1.25;
+    }
+    .cover h1 span { color: #512bd4; }
+    .cover .subtitle {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #555;
+    }
+    .cover .meta {
+      margin-top: 22px;
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* ── Section Headings ────────────────────────── */
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #512bd4;
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #ede8ff;
+    }
+    h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #1e1e2e;
+      margin: 22px 0 8px;
+    }
+
+    /* ── Prose ───────────────────────────────────── */
+    p  { margin-bottom: 12px; }
+    ul, ol { padding-left: 22px; margin-bottom: 12px; }
+    li { margin-bottom: 5px; }
+
+    /* ── Tables ──────────────────────────────────── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px;
+      font-size: 13px;
+    }
+    th {
+      background: #512bd4;
+      color: #fff;
+      padding: 9px 13px;
+      text-align: left;
+      font-weight: 600;
+    }
+    td {
+      padding: 8px 13px;
+      border-bottom: 1px solid #ede8ff;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: #faf8ff; }
+
+    /* ── Code Blocks ─────────────────────────────── */
+    pre {
+      background: #1e1e2e;
+      color: #cdd6f4;
+      border-radius: 8px;
+      padding: 18px 20px;
+      font-family: 'Cascadia Code', 'Consolas', monospace;
+      font-size: 12.5px;
+      line-height: 1.65;
+      overflow-x: auto;
+      margin: 10px 0 18px;
+      position: relative;
+    }
+    pre .file-label {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      color: #a6adc8;
+      margin-bottom: 10px;
+      padding-bottom: 7px;
+      border-bottom: 1px solid #313244;
+    }
+    /* Inline code */
+    code {
+      background: #ede8ff;
+      color: #512bd4;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-family: 'Cascadia Code', 'Consolas', monospace;
+      font-size: 12.5px;
+    }
+    pre code { background: none; color: inherit; padding: 0; font-size: inherit; }
+
+    /* Syntax colours */
+    .kw  { color: #cba6f7; }   /* keywords   */
+    .ty  { color: #89b4fa; }   /* types      */
+    .st  { color: #a6e3a1; }   /* strings    */
+    .cm  { color: #6c7086; }   /* comments   */
+    .mn  { color: #fab387; }   /* numbers    */
+    .at  { color: #f38ba8; }   /* attributes */
+    .mt  { color: #f9e2af; }   /* methods    */
+
+    /* ── Annotation lines ────────────────────────── */
+    .ann {
+      display: flex;
+      gap: 10px;
+      margin: 4px 0 4px 4px;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+    .ann-num {
+      min-width: 22px;
+      font-weight: 700;
+      color: #512bd4;
+      text-align: right;
+      padding-top: 1px;
+    }
+    .ann-text { color: #374151; }
+
+    /* ── Pipeline Box ────────────────────────────── */
+    .pipeline {
+      background: #1e1e2e;
+      color: #cdd6f4;
+      border-radius: 8px;
+      padding: 20px 28px;
+      font-family: 'Cascadia Code', 'Consolas', monospace;
+      font-size: 12.5px;
+      line-height: 2;
+      margin: 14px 0 20px;
+    }
+    .pipeline .arrow { color: #89b4fa; }
+    .pipeline .box   { color: #a6e3a1; }
+    .pipeline .note  { color: #f9e2af; font-size: 11px; }
+
+    /* ── Callout boxes ───────────────────────────── */
+    .callout {
+      border-left: 4px solid #512bd4;
+      background: #faf8ff;
+      border-radius: 0 8px 8px 0;
+      padding: 12px 16px;
+      margin: 14px 0;
+      font-size: 13px;
+    }
+    .callout.warning {
+      border-color: #f38ba8;
+      background: #fff5f5;
+    }
+    .callout.success {
+      border-color: #a6e3a1;
+      background: #f0fff4;
+    }
+    .callout strong { display: block; margin-bottom: 4px; }
+
+    /* ── Step chips ──────────────────────────────── */
+    .step-chip {
+      display: inline-block;
+      background: #512bd4;
+      color: #fff;
+      border-radius: 50%;
+      width: 26px;
+      height: 26px;
+      text-align: center;
+      line-height: 26px;
+      font-weight: 700;
+      font-size: 13px;
+      margin-right: 8px;
+    }
+
+    /* ── Before / After ─────────────────────────── */
+    .diff-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 14px 0;
+    }
+    .diff-grid pre { margin: 0; }
+    .diff-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .diff-label.before { color: #f38ba8; }
+    .diff-label.after  { color: #a6e3a1; }
+
+    /* ── Print button ────────────────────────────── */
+    .print-btn {
+      display: inline-block;
+      background: #512bd4;
+      color: #fff;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 30px;
+    }
+    .print-btn:hover { background: #6840e0; }
+
+    /* ── Footer ──────────────────────────────────── */
+    .footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 2px solid #ede8ff;
+      font-size: 11.5px;
+      color: #aaa;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ═══ PRINT BUTTON ══════════════════════════════════ -->
+  <div class="no-print" style="text-align:right">
+    <button class="print-btn" onclick="window.print()">🖨 Save / Print as PDF</button>
+  </div>
+
+  <!-- ═══ COVER ════════════════════════════════════════ -->
+  <div class="cover">
+    <div class="badge">Training Guide · Blazor WebAssembly</div>
+    <h1>Automatic Bearer Token Injection<br>Using a <span>Custom DelegatingHandler</span></h1>
+    <p class="subtitle">
+      Eliminate repetitive JWT header code from every component<br>
+      with a centralised, reusable HTTP pipeline handler.
+    </p>
+    <p class="meta">Technology: .NET 10 · Blazor WebAssembly · ASP.NET Core Identity · JWT</p>
+  </div>
+
+  <!-- ═══ 1. WHAT WE ARE SOLVING ════════════════════════ -->
+  <h2 class="no-break">1 · Problem Statement</h2>
+  <p>
+    In the current <strong>EmployeeApp.UI</strong> project, every Blazor component that
+    needs to call a secured API endpoint copies the same three lines before the request:
+  </p>
+  <pre>
+<span class="file-label">📄 EmployeeList.razor (current pattern)</span><span class="kw">var</span> token = <span class="kw">await</span> Js.<span class="mt">InvokeAsync</span>&lt;<span class="ty">string</span>&gt;(<span class="st">"localStorage.getItem"</span>, <span class="st">"token"</span>);
+
+Http.DefaultRequestHeaders.Authorization =
+    <span class="kw">new</span> <span class="ty">AuthenticationHeaderValue</span>(<span class="st">"Bearer"</span>, token);
+
+Employees = <span class="kw">await</span> Http.<span class="mt">GetFromJsonAsync</span>&lt;<span class="ty">List</span>&lt;<span class="ty">EmployeeDto</span>&gt;&gt;(<span class="st">"api/employees"</span>);
+</pre>
+
+  <table>
+    <tr><th>Problem</th><th>Why it matters</th></tr>
+    <tr>
+      <td><strong>Code duplication</strong></td>
+      <td>The same 3 lines appear in <em>every</em> component that calls the API — brittle and hard to maintain.</td>
+    </tr>
+    <tr>
+      <td><strong>Shared mutable state</strong></td>
+      <td><code>DefaultRequestHeaders</code> is shared across all requests on the same <code>HttpClient</code> instance. Mutating it from one component can interfere with concurrent requests.</td>
+    </tr>
+    <tr>
+      <td><strong>Wrong header target</strong></td>
+      <td><code>DefaultRequestHeaders</code> applies to the client object. The correct place to set an Authorization header is <code>request.Headers</code> (per-request), which is thread-safe.</td>
+    </tr>
+    <tr>
+      <td><strong>Leaky abstraction</strong></td>
+      <td>UI components must know about token storage (localStorage). They should only care about data, not authentication mechanics.</td>
+    </tr>
+  </table>
+
+  <!-- ═══ 2. THE SOLUTION ═══════════════════════════════ -->
+  <h2>2 · The Solution — Custom <code>DelegatingHandler</code></h2>
+  <p>
+    A <strong>DelegatingHandler</strong> is a piece of middleware that sits inside the
+    <code>HttpClient</code> request pipeline. Every time <em>any</em> component sends
+    an HTTP request through the client, the handler runs first — it reads the JWT from
+    localStorage and attaches it to the request header automatically.
+    Components never need to touch headers again.
+  </p>
+
+  <div class="pipeline">
+<span class="box">  Component</span>  <span class="note">// calls Http.GetFromJsonAsync(), Http.DeleteAsync(), etc.</span>
+      <span class="arrow">↓</span>
+<span class="box">  AuthTokenHandler.SendAsync()</span>   <span class="note">// ← our new handler</span>
+      <span class="note">   reads token from localStorage</span>
+      <span class="note">   sets  request.Headers.Authorization = "Bearer &lt;token&gt;"</span>
+      <span class="arrow">↓</span>
+<span class="box">  HttpClientHandler</span>   <span class="note">// built-in handler — sends the request over the wire</span>
+      <span class="arrow">↓</span>
+<span class="box">  ASP.NET Core API</span>  <span class="note">// receives request with Authorization header already set</span>
+  </div>
+
+  <div class="callout success">
+    <strong>✅ Key Benefit</strong>
+    The <code>AuthTokenHandler</code> is registered <em>once</em> in <code>Program.cs</code>.
+    Every component benefits automatically — zero per-component changes needed.
+  </div>
+
+  <!-- ═══ 3. STEP-BY-STEP IMPLEMENTATION ════════════════ -->
+  <h2>3 · Step-by-Step Implementation</h2>
+
+  <!-- STEP 1 -->
+  <h3><span class="step-chip">1</span>Add <code>GetTokenAsync()</code> to <code>CustomAuthenticationStateProvider</code></h3>
+  <p>
+    The handler needs a way to retrieve the current JWT. Rather than letting it call
+    JavaScript directly (which would couple it to localStorage), we expose a single
+    helper method on the existing <code>CustomAuthenticationStateProvider</code>.
+  </p>
+
+  <pre>
+<span class="file-label">📄 Auth/CustomAuthenticationStateProvider.cs  — add this method</span><span class="cm">// Returns the raw JWT string stored in the browser's localStorage,</span>
+<span class="cm">// or null if the user is not logged in.</span>
+<span class="kw">public async</span> <span class="ty">Task</span>&lt;<span class="ty">string</span>?&gt; <span class="mt">GetTokenAsync</span>()
+{
+    <span class="kw">return await</span> _js.<span class="mt">InvokeAsync</span>&lt;<span class="ty">string</span>&gt;(<span class="st">"localStorage.getItem"</span>, <span class="st">"token"</span>);
+}
+</pre>
+
+  <div class="ann"><span class="ann-num">①</span><span class="ann-text"><code>Task&lt;string?&gt;</code> — the method is asynchronous because calling JavaScript via <code>IJSRuntime</code> in Blazor WASM is an async operation (it crosses the .NET ↔ JS boundary).</span></div>
+  <div class="ann"><span class="ann-num">②</span><span class="ann-text"><code>_js.InvokeAsync&lt;string&gt;</code> — calls the browser's native <code>localStorage.getItem("token")</code> function and returns the stored string value. If the key does not exist, it returns <code>null</code>.</span></div>
+  <div class="ann"><span class="ann-num">③</span><span class="ann-text"><code>string?</code> nullable return — if the user is not logged in, the token will be <code>null</code>. The handler checks for this before setting the header.</span></div>
+
+  <!-- STEP 2 -->
+  <h3><span class="step-chip">2</span>Create the <code>AuthTokenHandler</code> class</h3>
+  <p>
+    Create a new file <code>Auth/AuthTokenHandler.cs</code>. This class extends
+    <code>DelegatingHandler</code>, which is the standard .NET base class for HTTP
+    middleware handlers.
+  </p>
+
+  <pre>
+<span class="file-label">📄 Auth/AuthTokenHandler.cs  — create this new file</span><span class="kw">using</span> System.Net.Http.Headers;
+
+<span class="kw">namespace</span> <span class="ty">EmployeeApp.UI.Auth</span>;
+
+<span class="kw">public class</span> <span class="ty">AuthTokenHandler</span> : <span class="ty">DelegatingHandler</span>           <span class="cm">// ①</span>
+{
+    <span class="kw">private readonly</span> <span class="ty">CustomAuthenticationStateProvider</span> _authProvider;  <span class="cm">// ②</span>
+
+    <span class="kw">public</span> <span class="ty">AuthTokenHandler</span>(<span class="ty">CustomAuthenticationStateProvider</span> authProvider) <span class="cm">// ③</span>
+    {
+        _authProvider = authProvider;
+    }
+
+    <span class="kw">protected override async</span> <span class="ty">Task</span>&lt;<span class="ty">HttpResponseMessage</span>&gt; <span class="mt">SendAsync</span>(     <span class="cm">// ④</span>
+        <span class="ty">HttpRequestMessage</span> request,
+        <span class="ty">CancellationToken</span> cancellationToken)
+    {
+        <span class="kw">var</span> token = <span class="kw">await</span> _authProvider.<span class="mt">GetTokenAsync</span>();            <span class="cm">// ⑤</span>
+
+        <span class="kw">if</span> (!<span class="ty">string</span>.<span class="mt">IsNullOrEmpty</span>(token))                           <span class="cm">// ⑥</span>
+            request.Headers.Authorization =
+                <span class="kw">new</span> <span class="ty">AuthenticationHeaderValue</span>(<span class="st">"Bearer"</span>, token);  <span class="cm">// ⑦</span>
+
+        <span class="kw">return await</span> <span class="kw">base</span>.<span class="mt">SendAsync</span>(request, cancellationToken);   <span class="cm">// ⑧</span>
+    }
+}
+</pre>
+
+  <div class="ann"><span class="ann-num">①</span><span class="ann-text"><code>: DelegatingHandler</code> — inheriting from this base class lets us hook into the <code>HttpClient</code> pipeline. The base class handles the chain of responsibility: it calls the next handler after ours finishes.</span></div>
+  <div class="ann"><span class="ann-num">②</span><span class="ann-text">We store a reference to <code>CustomAuthenticationStateProvider</code> so we can call its <code>GetTokenAsync()</code> method. This is plain <strong>constructor injection</strong>.</span></div>
+  <div class="ann"><span class="ann-num">③</span><span class="ann-text">The constructor accepts the provider. The ASP.NET Core DI container automatically supplies it when the handler is resolved — no manual wiring needed.</span></div>
+  <div class="ann"><span class="ann-num">④</span><span class="ann-text"><code>SendAsync</code> is the single method we override. It is called by the runtime for <em>every</em> HTTP request made through the associated <code>HttpClient</code>. The <code>request</code> parameter represents the outgoing HTTP request we can modify.</span></div>
+  <div class="ann"><span class="ann-num">⑤</span><span class="ann-text">We read the JWT from localStorage via the provider. This is the <em>only</em> place in the entire app where this read happens for outgoing API calls.</span></div>
+  <div class="ann"><span class="ann-num">⑥</span><span class="ann-text">We only set the header when a token actually exists. If the user is not logged in, the request goes through unauthenticated — which is correct for public endpoints.</span></div>
+  <div class="ann"><span class="ann-num">⑦</span><span class="ann-text"><code>request.Headers.Authorization</code> — this is the <strong>per-request</strong> header, not the shared <code>DefaultRequestHeaders</code>. It is set fresh for every individual request, making it completely thread-safe.</span></div>
+  <div class="ann"><span class="ann-num">⑧</span><span class="ann-text"><code>base.SendAsync(...)</code> — passes the (now-modified) request to the <em>next</em> handler in the pipeline (the built-in <code>HttpClientHandler</code> that performs the actual network call) and returns its response back up the chain.</span></div>
+
+  <!-- STEP 3 -->
+  <h3><span class="step-chip">3</span>Register everything in <code>Program.cs</code></h3>
+  <p>
+    Replace the current single-line <code>HttpClient</code> registration with a named
+    client that has the handler attached, then keep a convenience scoped alias so
+    all existing <code>@inject HttpClient Http</code> lines continue to work unchanged.
+  </p>
+
+  <pre>
+<span class="file-label">📄 Program.cs  — replace the HttpClient registration</span><span class="cm">// ── Before (remove this line) ────────────────────────────────────────</span>
+<span class="cm">// builder.Services.AddScoped(sp =&gt;</span>
+<span class="cm">//     new HttpClient { BaseAddress = new Uri("https://localhost:7021/") });</span>
+
+<span class="cm">// ── After (add these lines) ──────────────────────────────────────────</span>
+
+builder.Services.<span class="mt">AddTransient</span>&lt;<span class="ty">AuthTokenHandler</span>&gt;();               <span class="cm">// ①</span>
+
+builder.Services                                                     <span class="cm">// ②</span>
+    .<span class="mt">AddHttpClient</span>(<span class="st">"Api"</span>, client =&gt;
+        client.BaseAddress = <span class="kw">new</span> <span class="ty">Uri</span>(<span class="st">"https://localhost:7021/"</span>))   <span class="cm">// ③</span>
+    .<span class="mt">AddHttpMessageHandler</span>&lt;<span class="ty">AuthTokenHandler</span>&gt;();                     <span class="cm">// ④</span>
+
+builder.Services.<span class="mt">AddScoped</span>(sp =&gt;                                   <span class="cm">// ⑤</span>
+    sp.<span class="mt">GetRequiredService</span>&lt;<span class="ty">IHttpClientFactory</span>&gt;()
+      .<span class="mt">CreateClient</span>(<span class="st">"Api"</span>));
+</pre>
+
+  <div class="ann"><span class="ann-num">①</span><span class="ann-text"><code>AddTransient&lt;AuthTokenHandler&gt;()</code> — registers the handler with a <strong>Transient</strong> lifetime. DelegatingHandlers must be Transient (not Scoped) to avoid socket exhaustion; the factory manages the actual handler instance reuse internally.</span></div>
+  <div class="ann"><span class="ann-num">②</span><span class="ann-text"><code>AddHttpClient("Api", ...)</code> — creates a <strong>named</strong> <code>HttpClient</code> configuration called <code>"Api"</code>. Named clients are managed by <code>IHttpClientFactory</code>, which correctly pools the underlying <code>HttpClientHandler</code> to avoid socket exhaustion.</span></div>
+  <div class="ann"><span class="ann-num">③</span><span class="ann-text">Sets the <code>BaseAddress</code> on the named client exactly as before, so relative URLs like <code>"api/employees"</code> still resolve correctly.</span></div>
+  <div class="ann"><span class="ann-num">④</span><span class="ann-text"><code>AddHttpMessageHandler&lt;AuthTokenHandler&gt;()</code> — inserts our handler into the pipeline for this named client. This is the single line that makes the automatic token injection work for every request.</span></div>
+  <div class="ann"><span class="ann-num">⑤</span><span class="ann-text">Registers a <strong>Scoped</strong> <code>HttpClient</code> by resolving the named client from the factory. This means <code>@inject HttpClient Http</code> in all existing Blazor components continues to work without any changes to those files.</span></div>
+
+  <!-- STEP 4 -->
+  <h3><span class="step-chip">4</span>Clean up the components</h3>
+  <p>Now that the handler manages the token header, remove the duplicated token code from every component.</p>
+
+  <div class="diff-grid">
+    <div>
+      <p class="diff-label before">✗ Before (remove all of this)</p>
+      <pre style="font-size:11.5px;"><span class="at">@using System.Net.Http.Headers</span>
+<span class="at">@inject IJSRuntime Js</span>
+
+<span class="cm">// In every method:</span>
+<span class="kw">var</span> token = <span class="kw">await</span> Js
+  .<span class="mt">InvokeAsync</span>&lt;<span class="ty">string</span>&gt;(
+    <span class="st">"localStorage.getItem"</span>,
+    <span class="st">"token"</span>);
+
+Http.DefaultRequestHeaders
+  .Authorization =
+  <span class="kw">new</span> <span class="ty">AuthenticationHeaderValue</span>(
+    <span class="st">"Bearer"</span>, token);</pre>
+    </div>
+    <div>
+      <p class="diff-label after">✓ After (just make the call)</p>
+      <pre style="font-size:11.5px;"><span class="cm">// No @using, no @inject IJSRuntime
+// No token reading
+// No header setting</span>
+
+
+
+Employees = <span class="kw">await</span> Http
+  .<span class="mt">GetFromJsonAsync</span>&lt;
+    <span class="ty">List</span>&lt;<span class="ty">EmployeeDto</span>&gt;&gt;(
+    <span class="st">"api/employees"</span>);
+
+<span class="cm">// Header is already set
+// by AuthTokenHandler ✅</span></pre>
+    </div>
+  </div>
+
+  <!-- ═══ 4. HOW IT ALL FITS TOGETHER ══════════════════ -->
+  <h2>4 · Complete File Reference</h2>
+
+  <h3>Final <code>CustomAuthenticationStateProvider.cs</code> (only the addition)</h3>
+  <pre>
+<span class="file-label">📄 Auth/CustomAuthenticationStateProvider.cs — only showing the new method</span><span class="cm">// Existing class body stays unchanged.
+// Add only this one method:</span>
+
+<span class="kw">public async</span> <span class="ty">Task</span>&lt;<span class="ty">string</span>?&gt; <span class="mt">GetTokenAsync</span>()
+{
+    <span class="kw">return await</span> _js.<span class="mt">InvokeAsync</span>&lt;<span class="ty">string</span>&gt;(<span class="st">"localStorage.getItem"</span>, <span class="st">"token"</span>);
+}
+</pre>
+
+  <h3>Final <code>AuthTokenHandler.cs</code> (complete file)</h3>
+  <pre>
+<span class="file-label">📄 Auth/AuthTokenHandler.cs</span><span class="kw">using</span> System.Net.Http.Headers;
+
+<span class="kw">namespace</span> <span class="ty">EmployeeApp.UI.Auth</span>;
+
+<span class="kw">public class</span> <span class="ty">AuthTokenHandler</span> : <span class="ty">DelegatingHandler</span>
+{
+    <span class="kw">private readonly</span> <span class="ty">CustomAuthenticationStateProvider</span> _authProvider;
+
+    <span class="kw">public</span> <span class="ty">AuthTokenHandler</span>(<span class="ty">CustomAuthenticationStateProvider</span> authProvider)
+    {
+        _authProvider = authProvider;
+    }
+
+    <span class="kw">protected override async</span> <span class="ty">Task</span>&lt;<span class="ty">HttpResponseMessage</span>&gt; <span class="mt">SendAsync</span>(
+        <span class="ty">HttpRequestMessage</span> request,
+        <span class="ty">CancellationToken</span> cancellationToken)
+    {
+        <span class="kw">var</span> token = <span class="kw">await</span> _authProvider.<span class="mt">GetTokenAsync</span>();
+
+        <span class="kw">if</span> (!<span class="ty">string</span>.<span class="mt">IsNullOrEmpty</span>(token))
+            request.Headers.Authorization =
+                <span class="kw">new</span> <span class="ty">AuthenticationHeaderValue</span>(<span class="st">"Bearer"</span>, token);
+
+        <span class="kw">return await</span> <span class="kw">base</span>.<span class="mt">SendAsync</span>(request, cancellationToken);
+    }
+}
+</pre>
+
+  <h3>Final <code>Program.cs</code> (complete file)</h3>
+  <pre>
+<span class="file-label">📄 Program.cs</span><span class="kw">using</span> EmployeeApp.UI;
+<span class="kw">using</span> EmployeeApp.UI.Auth;
+<span class="kw">using</span> Microsoft.AspNetCore.Components.Authorization;
+<span class="kw">using</span> Microsoft.AspNetCore.Components.Web;
+<span class="kw">using</span> Microsoft.AspNetCore.Components.WebAssembly.Hosting;
+
+<span class="kw">var</span> builder = <span class="ty">WebAssemblyHostBuilder</span>.<span class="mt">CreateDefault</span>(args);
+builder.RootComponents.<span class="mt">Add</span>&lt;<span class="ty">App</span>&gt;(<span class="st">"#app"</span>);
+builder.RootComponents.<span class="mt">Add</span>&lt;<span class="ty">HeadOutlet</span>&gt;(<span class="st">"head::after"</span>);
+
+builder.Services.<span class="mt">AddTransient</span>&lt;<span class="ty">AuthTokenHandler</span>&gt;();
+
+builder.Services
+    .<span class="mt">AddHttpClient</span>(<span class="st">"Api"</span>, client =&gt;
+        client.BaseAddress = <span class="kw">new</span> <span class="ty">Uri</span>(<span class="st">"https://localhost:7021/"</span>))
+    .<span class="mt">AddHttpMessageHandler</span>&lt;<span class="ty">AuthTokenHandler</span>&gt;();
+
+builder.Services.<span class="mt">AddScoped</span>(sp =&gt;
+    sp.<span class="mt">GetRequiredService</span>&lt;<span class="ty">IHttpClientFactory</span>&gt;()
+      .<span class="mt">CreateClient</span>(<span class="st">"Api"</span>));
+
+builder.Services.<span class="mt">AddAuthorizationCore</span>();
+builder.Services.<span class="mt">AddScoped</span>&lt;<span class="ty">CustomAuthenticationStateProvider</span>&gt;();
+builder.Services.<span class="mt">AddScoped</span>&lt;<span class="ty">AuthenticationStateProvider</span>&gt;(sp =&gt;
+    sp.<span class="mt">GetRequiredService</span>&lt;<span class="ty">CustomAuthenticationStateProvider</span>&gt;());
+
+<span class="kw">await</span> builder.<span class="mt">Build</span>().<span class="mt">RunAsync</span>();
+</pre>
+
+  <!-- ═══ 5. QUICK CHECKLIST ════════════════════════════ -->
+  <h2>5 · Implementation Checklist for Trainees</h2>
+  <table>
+    <tr><th>#</th><th>Task</th><th>File</th></tr>
+    <tr><td>1</td><td>Add <code>GetTokenAsync()</code> method</td><td><code>Auth/CustomAuthenticationStateProvider.cs</code></td></tr>
+    <tr><td>2</td><td>Create the <code>AuthTokenHandler</code> class</td><td><code>Auth/AuthTokenHandler.cs</code> (new file)</td></tr>
+    <tr><td>3</td><td>Register handler and replace <code>HttpClient</code> registration</td><td><code>Program.cs</code></td></tr>
+    <tr><td>4</td><td>Remove token-reading code from each component</td><td>All <code>.razor</code> files that called the API</td></tr>
+    <tr><td>5</td><td>Remove unused <code>@using</code> and <code>@inject IJSRuntime Js</code> from those components</td><td>All <code>.razor</code> files cleaned in step 4</td></tr>
+    <tr><td>6</td><td>Run the app and verify login → employee list works</td><td>—</td></tr>
+  </table>
+
+  <!-- ═══ 6. COMMON MISTAKES ════════════════════════════ -->
+  <h2>6 · Common Mistakes to Avoid</h2>
+
+  <div class="callout warning">
+    <strong>⚠ Registering the handler as Scoped instead of Transient</strong>
+    <code>DelegatingHandler</code> must be registered as <code>AddTransient</code>.
+    Registering as <code>AddScoped</code> can cause socket exhaustion because the
+    handler's inner handler may be disposed prematurely.
+  </div>
+
+  <div class="callout warning">
+    <strong>⚠ Forgetting the Scoped alias for <code>HttpClient</code></strong>
+    If you only call <code>AddHttpClient("Api", ...)</code> and forget the
+    <code>AddScoped(sp =&gt; factory.CreateClient("Api"))</code> line, <code>@inject HttpClient Http</code>
+    in your Razor components will fail at runtime with a DI resolution error.
+  </div>
+
+  <div class="callout warning">
+    <strong>⚠ Still using <code>DefaultRequestHeaders</code></strong>
+    After adding the handler, remove <em>all</em> remaining
+    <code>Http.DefaultRequestHeaders.Authorization = ...</code> lines.
+    If both exist, the component line will overwrite the handler's header and you may
+    end up with the wrong (stale) token.
+  </div>
+
+  <div class="callout">
+    <strong>💡 Tip — Public endpoints</strong>
+    The handler only sets the header when a token exists. If a user is not logged in,
+    requests go through without an Authorization header, which is the correct behaviour
+    for public endpoints like <code>POST /api/auth/login</code>.
+  </div>
+
+  <!-- ═══ FOOTER ════════════════════════════════════════ -->
+  <div class="footer">
+    Blazor WebAssembly Training Guide · EmployeeApp · .NET 10 &nbsp;|&nbsp;
+    Generated by GitHub Copilot
+  </div>
+
+</div>
+</body>
+</html>
