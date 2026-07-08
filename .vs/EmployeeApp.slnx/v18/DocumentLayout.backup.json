@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Blazor-Demo\\EmployeeApp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\options\\garnetoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\options\\garnetoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\messaging\\employeeeventconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\messaging\\employeeeventconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|c:\\blazor-demo\\employeeapp\\employeeapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.Api\\EmployeeApp.Api.csproj|solutionrelative:employeeapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,6 +43,45 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.Api\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeApp.Api\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwDAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T06:07:23.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GarnetOptions.cs",
+              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Options\\GarnetOptions.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.Api\\Options\\GarnetOptions.cs",
+              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Options\\GarnetOptions.cs",
+              "RelativeToolTip": "EmployeeApp.Api\\Options\\GarnetOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T05:57:11.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeApp.Api\\appsettings.json",
+              "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\appsettings.json",
+              "RelativeToolTip": "EmployeeApp.Api\\appsettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-08T05:54:26.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "RabbitMqPublisher.cs",
               "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Messaging\\RabbitMqPublisher.cs",
               "RelativeDocumentMoniker": "EmployeeApp.Api\\Messaging\\RabbitMqPublisher.cs",
@@ -43,7 +94,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "EmployeeEventConsumer.cs",
               "DocumentMoniker": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Messaging\\EmployeeEventConsumer.cs",
               "RelativeDocumentMoniker": "EmployeeApp.Api\\Messaging\\EmployeeEventConsumer.cs",
@@ -51,8 +102,7 @@
               "RelativeToolTip": "EmployeeApp.Api\\Messaging\\EmployeeEventConsumer.cs",
               "ViewState": "AgIAAFoAAAAAAAAAAAAuwHIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T06:47:49.787Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-06T06:47:49.787Z"
             },
             {
               "$type": "Document",
@@ -62,7 +112,7 @@
               "RelativeDocumentMoniker": "EmployeeApp.Api\\Program.cs",
               "ToolTip": "C:\\Blazor-Demo\\EmployeeApp\\EmployeeApp.Api\\Program.cs",
               "RelativeToolTip": "EmployeeApp.Api\\Program.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAAABoAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-06T06:34:47.774Z",
               "EditorCaption": ""

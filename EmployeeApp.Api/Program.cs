@@ -2,6 +2,7 @@ using EmployeeApp.Api.Data;
 using EmployeeApp.Api.Mappings;
 using EmployeeApp.Api.Messaging;
 using EmployeeApp.Api.Middlewares;
+using EmployeeApp.Api.Options;
 using EmployeeApp.Api.Repositories;
 using EmployeeApp.Api.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -64,6 +65,20 @@ builder.Services.AddScoped<IEmployeeService, EmployeeService>();
 builder.Services.AddScoped<IAuthService,AuthService>();
 builder.Services.AddSingleton<RabbitMqPublisher>();
 builder.Services.AddHostedService<EmployeeEventConsumer>();
+builder.Services.Configure<GarnetOptions>(builder.Configuration.GetSection("Garnet"));
+builder.Services.AddStackExchangeRedisCache(option => {
+
+
+    var garnetOptions = builder.Configuration.GetSection("Garnet").Get<GarnetOptions>()
+                ?? new GarnetOptions();
+
+    option.Configuration = garnetOptions.ConnectionString;
+    option.InstanceName= garnetOptions.InstanceName;
+
+
+
+});
+
 builder.Services.AddCors(p =>
 {
     p.AddPolicy("CorsPolicy", cfg =>
